@@ -1,8 +1,13 @@
 Nessa página você encontra informações gerais sobre os dados.
 
-# Limpeza de dados
+## Onde encontrá-los?
 
-# Natureza das despesas
+Por enquanto, as bases de dados estão abrigadas no [Kaggle](https://www.kaggle.com/anapaulagomes/datasets).
+Você pode baixar os arquivos lá ou executar os nossos coletores utilizando a [Maria Quitéria](https://github.com/DadosAbertosDeFeira/maria-quiteria/).
+
+## Limpeza de dados
+
+## Natureza das despesas
 
 https://www.tcm.ba.gov.br/contabilidade-municipal/
 
