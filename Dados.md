@@ -1,3 +1,9 @@
+Nessa página você encontra informações gerais sobre os dados.
+
+# Limpeza de dados
+
+# Natureza das despesas
+
 https://www.tcm.ba.gov.br/contabilidade-municipal/
 
 Entenda mais:
