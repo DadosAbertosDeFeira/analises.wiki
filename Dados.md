@@ -7,6 +7,10 @@ Você pode baixar os arquivos lá ou executar os nossos coletores utilizando a [
 
 ## Limpeza de dados
 
+Encontre [aqui](https://github.com/DadosAbertosDeFeira/analises/tree/master/etl) métodos para te auxiliar na limpeza dos dados.
+
+Caso tenha algum método que você acha que análises diferentes podem se beneficiar, fique a vontade para abrir uma _issue_.
+
 ## Classificação orçamentária
 
 Ou Classificação da Receita e Despesa Orçamentária por Natureza.
