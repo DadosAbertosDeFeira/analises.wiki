@@ -1,5 +1,5 @@
 No módulo `scripts` você pode encontrar vários métodos úteis para sua análise de dados.
-Aqui vamos mostrar alguns deles com exemplos.
+Aqui vamos mostrar alguns deles e exemplos de uso no [Pandas](https://pandas.pydata.org/).
 
 ### Convertendo valores de string para float
 
