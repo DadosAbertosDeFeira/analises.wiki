@@ -2,7 +2,7 @@ Nessa página você encontra informações gerais sobre os dados.
 
 ## Onde encontrá-los?
 
-Por enquanto, as bases de dados estão abrigadas no [Kaggle](https://www.kaggle.com/anapaulagomes/datasets).
+Por enquanto, as bases de dados estão abrigadas no [Kaggle](https://www.kaggle.com/dadosabertosdefeira/).
 Você pode baixar os arquivos lá ou executar os nossos coletores utilizando a [Maria Quitéria](https://github.com/DadosAbertosDeFeira/maria-quiteria/).
 
 ## Limpeza de dados
