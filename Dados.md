@@ -2,8 +2,14 @@ Nessa página você encontra informações gerais sobre os dados.
 
 ## Onde encontrá-los?
 
+### Dados coletados por nós
+
 Por enquanto, as bases de dados estão abrigadas no [Kaggle](https://www.kaggle.com/dadosabertosdefeira/).
 Você pode baixar os arquivos lá ou executar os nossos coletores utilizando a [Maria Quitéria](https://github.com/DadosAbertosDeFeira/maria-quiteria/).
+
+### Outras bases de dados
+
+* [basedosdados.org](https://basedosdados.org/): aqui bases de dados como das [eleições](https://basedosdados.org/dataset/br-tse-eleicoes)
 
 ## Limpeza de dados
 
