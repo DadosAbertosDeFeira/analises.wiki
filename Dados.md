@@ -9,7 +9,12 @@ Você pode baixar os arquivos lá ou executar os nossos coletores utilizando a [
 
 ### Outras bases de dados
 
-* [basedosdados.org](https://basedosdados.org/): aqui bases de dados como das [eleições](https://basedosdados.org/dataset/br-tse-eleicoes)
+* [Portal da Transparência da prefeitura de Feira de Santana](http://www.transparencia.feiradesantana.ba.gov.br/): aqui dados como despesas, receitas, contratos, multas de trânsito
+* [Portal da Transparência da câmara de vereadores de Feira de Santana](https://www.transparencia.feiradesantana.ba.leg.br/): aqui dados como despesas, receitas, contratos, servidores
+* [Tribunal de Contas dos Municípios da Bahia](https://www.tcm.ba.gov.br/): dados dos servidores e salários, despesas com saúde, publicidade e educação, obras
+* [Base dos Dados](https://basedosdados.org/): aqui bases de dados como das [eleições](https://basedosdados.org/dataset/br-tse-eleicoes), [Relação Anual de Informações Sociais (RAIS)](https://basedosdados.org/dataset/br-me-rais) e mais
+* [brasil.io](https://brasil.io/): dados como beneficiários do auxílio emergencial e números da COVID-19
+* [Minha Receita](http://minhareceita.org/): uma API para consultar dados da receita federal sobre empresas (CNPJs, sócios etc)
 
 ## Limpeza de dados
 
