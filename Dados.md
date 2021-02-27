@@ -26,6 +26,12 @@ Caso tenha algum método que você acha que análises diferentes podem se benefi
 
 ## Dicionário de dados
 
+Cada pacote de dados deve ter um arquivo chamado `tableschema.json` junto com o CSV ou JSON.
+Eles serão responsáveis por explicar campo a campo.
+
+Na próxima seção documentamentos dados que ainda não são coletados por nós mas estão disponíveis
+no portal da transparência.
+
 ### Despesas
 
 Os dados das despesas da Prefeitura e da Câmara são bastante similares. Algumas informações são importantes ter em mente:
